@@ -344,7 +344,7 @@ ${qa}
 文体は短く、テンポよく。絵文字は使わない。`;
 
   try {
-    const res = await fetch("https://api.anthropic.com/v1/messages", {
+    const res = await fetch("https://fukugyo-api.siki0524.workers.dev/", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({
