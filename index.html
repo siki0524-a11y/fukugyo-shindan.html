@@ -30,185 +30,142 @@
     padding: 24px 16px;
   }
 
-  .wrapper {
-    width: 100%;
-    max-width: 480px;
-  }
+  .wrapper { width: 100%; max-width: 480px; }
 
-  /* HEADER */
-  .header {
-    text-align: center;
-    margin-bottom: 40px;
-  }
-  .header .label {
-    font-size: 11px;
-    letter-spacing: 4px;
-    color: var(--muted);
-    text-transform: uppercase;
-    margin-bottom: 8px;
-  }
-  .header h1 {
-    font-size: 32px;
-    font-weight: 900;
-    line-height: 1.1;
-  }
-  .header h1 span {
-    color: var(--accent);
-  }
+  .header { text-align: center; margin-bottom: 40px; }
+  .header .label { font-size: 11px; letter-spacing: 4px; color: var(--muted); text-transform: uppercase; margin-bottom: 8px; }
+  .header h1 { font-size: 32px; font-weight: 900; line-height: 1.1; }
+  .header h1 span { color: var(--accent); }
 
-  /* PROGRESS */
-  .progress-wrap {
-    margin-bottom: 32px;
-  }
-  .progress-bar {
-    height: 3px;
-    background: var(--border);
-    border-radius: 2px;
-    overflow: hidden;
-  }
-  .progress-fill {
-    height: 100%;
-    background: var(--accent);
-    border-radius: 2px;
-    transition: width 0.4s cubic-bezier(.4,0,.2,1);
-  }
-  .progress-label {
-    font-size: 12px;
-    color: var(--muted);
-    margin-top: 8px;
-    text-align: right;
-  }
+  .progress-wrap { margin-bottom: 32px; }
+  .progress-bar { height: 3px; background: var(--border); border-radius: 2px; overflow: hidden; }
+  .progress-fill { height: 100%; background: var(--accent); border-radius: 2px; transition: width 0.4s cubic-bezier(.4,0,.2,1); }
+  .progress-label { font-size: 12px; color: var(--muted); margin-top: 8px; text-align: right; }
 
-  /* QUESTION CARD */
-  .card {
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 16px;
-    padding: 28px 24px;
-    animation: fadeUp 0.3s ease;
-  }
+  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 28px 24px; animation: fadeUp 0.3s ease; }
   @keyframes fadeUp {
     from { opacity: 0; transform: translateY(12px); }
     to   { opacity: 1; transform: translateY(0); }
   }
 
-  .q-num {
-    font-size: 11px;
-    letter-spacing: 3px;
-    color: var(--accent);
-    text-transform: uppercase;
-    margin-bottom: 12px;
-  }
-  .q-text {
-    font-size: 19px;
-    font-weight: 700;
-    line-height: 1.5;
-    margin-bottom: 24px;
-  }
+  .q-num { font-size: 11px; letter-spacing: 3px; color: var(--accent); text-transform: uppercase; margin-bottom: 12px; }
+  .q-text { font-size: 19px; font-weight: 700; line-height: 1.5; margin-bottom: 24px; }
 
-  .options {
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-  }
+  .options { display: flex; flex-direction: column; gap: 10px; }
   .option {
-    background: transparent;
-    border: 1px solid var(--border);
-    border-radius: 10px;
-    padding: 14px 18px;
-    color: var(--text);
-    font-family: 'Noto Sans JP', sans-serif;
-    font-size: 15px;
-    cursor: pointer;
-    text-align: left;
+    background: transparent; border: 1px solid var(--border); border-radius: 10px;
+    padding: 14px 18px; color: var(--text); font-family: 'Noto Sans JP', sans-serif;
+    font-size: 15px; cursor: pointer; text-align: left;
     transition: border-color 0.15s, background 0.15s, transform 0.1s;
   }
-  .option:hover {
-    border-color: var(--accent);
-    background: rgba(200,255,0,0.05);
-    transform: translateX(4px);
-  }
-  .option.selected {
-    border-color: var(--accent);
-    background: rgba(200,255,0,0.1);
-    color: var(--accent);
-  }
+  .option:hover { border-color: var(--accent); background: rgba(200,255,0,0.05); transform: translateX(4px); }
 
-  /* RESULT */
-  .result-card {
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 16px;
-    padding: 28px 24px;
-    animation: fadeUp 0.4s ease;
-    display: none;
-  }
+  .result-card { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 28px 24px; animation: fadeUp 0.4s ease; display: none; }
   .result-card.show { display: block; }
 
-  .result-header {
-    font-size: 12px;
-    letter-spacing: 3px;
-    color: var(--accent);
+  .result-header { font-size: 11px; letter-spacing: 3px; color: var(--accent); text-transform: uppercase; margin-bottom: 16px; }
+  .result-type { font-size: 26px; font-weight: 900; color: var(--accent); margin-bottom: 6px; line-height: 1.2; }
+  .result-summary { font-size: 14px; color: var(--muted); margin-bottom: 20px; line-height: 1.7; }
+
+  .section-label { font-size: 10px; letter-spacing: 2px; color: var(--muted); text-transform: uppercase; margin-bottom: 8px; }
+
+  .reason-box {
+    background: rgba(200,255,0,0.05); border-left: 2px solid var(--accent);
+    padding: 12px 16px; border-radius: 0 8px 8px 0; margin-bottom: 20px;
+    font-size: 14px; line-height: 1.8; color: #ccc;
+  }
+
+  .first-action {
+    background: rgba(255,107,53,0.08); border: 1px solid rgba(255,107,53,0.3);
+    border-radius: 10px; padding: 14px 16px; margin-bottom: 20px;
+    font-size: 14px; line-height: 1.8; color: #eee;
+  }
+  .first-action strong { color: var(--accent2); display: block; margin-bottom: 4px; font-size: 10px; letter-spacing: 2px; text-transform: uppercase; }
+
+  .sites { display: flex; flex-direction: column; gap: 10px; margin-bottom: 14px; }
+  .site-btn {
+    display: flex; align-items: center; justify-content: space-between;
+    background: transparent; border: 1px solid var(--border); border-radius: 10px;
+    padding: 14px 18px; color: var(--text); text-decoration: none;
+    transition: border-color 0.15s, background 0.15s;
+  }
+  .site-btn:hover { border-color: var(--accent); background: rgba(200,255,0,0.05); }
+  .site-btn-left { display: flex; flex-direction: column; gap: 3px; }
+  .site-name { font-size: 15px; font-weight: 700; }
+  .site-label { font-size: 11px; color: var(--muted); }
+  .site-arrow { color: var(--accent); font-size: 16px; }
+
+  .usage-tip {
+    font-size: 12px; color: var(--muted); line-height: 1.7;
+    padding: 10px 14px; border: 1px dashed var(--border); border-radius: 8px; margin-bottom: 16px;
+  }
+
+  .caution {
+    font-size: 12px; color: #aaa; line-height: 1.7; margin-bottom: 20px;
+    padding: 10px 14px 10px 16px; border-left: 2px solid #333; border-radius: 0 6px 6px 0;
+  }
+
+  .sub-result {
+    margin-bottom: 22px;
+    padding: 12px 14px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: rgba(255,255,255,0.01);
+  }
+  .sub-result-title {
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: var(--muted);
     text-transform: uppercase;
-    margin-bottom: 12px;
+    margin-bottom: 6px;
   }
-  .result-title {
-    font-size: 22px;
-    font-weight: 900;
-    margin-bottom: 20px;
-    line-height: 1.4;
+  .sub-result-text {
+    font-size: 13px;
+    line-height: 1.7;
+    color: #cfcfcf;
   }
-  .result-title em {
-    color: var(--accent);
-    font-style: normal;
-  }
+  .sub-result-text strong { color: var(--accent); }
 
-  .result-body {
-    font-size: 14px;
-    line-height: 1.9;
-    color: #ccc;
-    white-space: pre-wrap;
-    min-height: 80px;
-  }
-
-  .loading-dots {
+  .actions {
     display: flex;
-    gap: 6px;
-    padding: 16px 0;
-  }
-  .dot {
-    width: 8px; height: 8px;
-    background: var(--accent);
-    border-radius: 50%;
-    animation: blink 1.2s infinite;
-  }
-  .dot:nth-child(2) { animation-delay: 0.2s; }
-  .dot:nth-child(3) { animation-delay: 0.4s; }
-  @keyframes blink {
-    0%,80%,100% { opacity: 0.2; }
-    40% { opacity: 1; }
+    gap: 10px;
+    margin-top: 4px;
+    flex-wrap: wrap;
   }
 
-  .retry-btn {
-    margin-top: 24px;
-    width: 100%;
+  .retry-btn,
+  .secondary-btn {
+    flex: 1 1 180px;
     padding: 14px;
     background: transparent;
-    border: 1px solid var(--accent);
+    border: 1px solid var(--border);
     border-radius: 10px;
-    color: var(--accent);
+    color: var(--muted);
     font-family: 'Noto Sans JP', sans-serif;
     font-size: 14px;
-    font-weight: 700;
     cursor: pointer;
-    transition: background 0.15s;
+    transition: border-color 0.15s, color 0.15s, background 0.15s;
   }
-  .retry-btn:hover { background: rgba(200,255,0,0.1); }
+  .retry-btn:hover,
+  .secondary-btn:hover { border-color: var(--accent); color: var(--accent); background: rgba(200,255,0,0.04); }
 
-  .error-msg {
-    color: var(--accent2);
-    font-size: 13px;
-    margin-top: 8px;
+  .debug-box {
+    display: none;
+    margin-top: 14px;
+    padding: 10px 12px;
+    border: 1px dashed var(--border);
+    border-radius: 8px;
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.7;
+    white-space: pre-wrap;
+  }
+
+  @media (max-width: 480px) {
+    .header h1 { font-size: 28px; }
+    .card, .result-card { padding: 24px 18px; }
+    .q-text { font-size: 17px; }
+    .result-type { font-size: 23px; }
   }
 </style>
 </head>
@@ -219,182 +176,330 @@
     <h1>あなたに合う<br><span>副業</span>を診断する</h1>
   </div>
 
-  <!-- PROGRESS -->
-  <div class="progress-wrap" id="progressWrap">
-    <div class="progress-bar">
-      <div class="progress-fill" id="progressFill" style="width:0%"></div>
-    </div>
-    <div class="progress-label" id="progressLabel">0 / 5</div>
+  <div class="progress-wrap">
+    <div class="progress-bar"><div class="progress-fill" id="progressFill" style="width:0%"></div></div>
+    <div class="progress-label" id="progressLabel">1 / 5</div>
   </div>
 
-  <!-- QUESTION CARD -->
   <div class="card" id="questionCard">
     <div class="q-num" id="qNum">Q1</div>
     <div class="q-text" id="qText"></div>
     <div class="options" id="options"></div>
   </div>
 
-  <!-- RESULT CARD -->
   <div class="result-card" id="resultCard">
     <div class="result-header">Your Result</div>
-    <div class="result-title" id="resultTitle"></div>
-    <div class="loading-dots" id="loadingDots" style="display:none">
-      <div class="dot"></div><div class="dot"></div><div class="dot"></div>
+    <div id="resultContent">
+      <div class="result-type" id="resultType"></div>
+      <div class="result-summary" id="resultSummary"></div>
+      <div class="section-label">向いている理由</div>
+      <div class="reason-box" id="resultReason"></div>
+      <div class="first-action"><strong>最初の一歩</strong><span id="resultFirstAction"></span></div>
+      <div class="section-label">おすすめサービス</div>
+      <div class="sites" id="resultSites"></div>
+      <div class="usage-tip" id="resultUsageTip"></div>
+      <div class="caution" id="resultCaution"></div>
+
+      <div class="sub-result" id="subResultBox" style="display:none;">
+        <div class="sub-result-title">次点の候補</div>
+        <div class="sub-result-text" id="subResultText"></div>
+      </div>
+
+      <div class="actions">
+        <button class="retry-btn" onclick="resetDiagnosis()">もう一度診断する</button>
+        <button class="secondary-btn" onclick="toggleDebug()">診断の内訳を見る</button>
+      </div>
+      <div class="debug-box" id="debugBox"></div>
     </div>
-    <div class="result-body" id="resultBody"></div>
-    <div class="error-msg" id="errorMsg"></div>
-    <button class="retry-btn" id="retryBtn" onclick="reset()">もう一度診断する</button>
   </div>
 </div>
 
 <script>
-const questions = [
-  {
-    text: "パソコンは使えますか？",
-    options: ["使える", "少しなら", "使えない"]
+const RESULT_DATA = {
+  "ポイ活": {
+    type: "ポイ活",
+    summary: "スマホひとつで、すきま時間にコツコツ稼げる。まず副業の感覚をつかむのにぴったり。",
+    reason: "すぐに収入が欲しい・作業時間が短い・新しいことが苦手、という条件に一番マッチ。難しい知識ゼロで今日から始められます。",
+    first_action: "まず1つアプリに登録して、今日中にポイントを1円でも獲得してみましょう。小さくても『稼げた』感覚が大事です。",
+    site1: { name: "モッピー", label: "まず始めるならこちら", url: "https://moppy.jp/" },
+    site2: { name: "ビッコレ", label: "仮想通貨にも興味がある人向け", url: "https://biccore.jp/" },
+    usage_tip: "💡 モッピーは定番の買い物・無料登録系案件が充実。ビッコレはポイントを仮想通貨に換えられる。",
+    caution: "⚠ 月5,000円以上を狙うには時間投資が必要。まずはお小遣い稼ぎとして気楽に始めるのがおすすめ。"
   },
-  {
-    text: "在宅でやりたいですか？",
-    options: ["在宅のみ", "外でもOK", "どちらでも"]
+  "アンケートモニター": {
+    type: "アンケートモニター",
+    summary: "意見を答えるだけでポイントが貯まる。在宅で、思ったより手軽に続けられる副業。",
+    reason: "在宅希望・短時間・難しいことが苦手という条件にぴったり。特別なスキルは一切不要で、日常の感想を答えるだけでOK。",
+    first_action: "まず2〜3サイトに登録して、今週中にアンケートを1本回答してみましょう。登録自体は5分でできます。",
+    site1: { name: "ライフメディア", label: "まず登録するならこちら", url: "https://www.lifemedia.jp/" },
+    site2: { name: "楽天インサイト", label: "楽天ポイント派はこちら", url: "https://insight.rakuten.co.jp/" },
+    usage_tip: "💡 ライフメディアは案件量が豊富で現金換金も可。楽天インサイトは楽天経済圏の人に特におすすめ。",
+    caution: "⚠ 1件あたりの報酬は低め。複数サイトを並行して使うことで収入が安定しやすくなります。"
   },
-  {
-    text: "今すぐ収入が必要ですか？",
-    options: ["すぐ欲しい", "どちらでも", "将来型でもOK"]
+  "スキマバイト": {
+    type: "スキマバイト（在宅案件）",
+    summary: "空き時間に在宅でできる単発の仕事。データ入力・簡単な作業系など、スキル不要の案件が多い。",
+    reason: "外出不要で在宅OK、すぐ収入が欲しいという条件に合っています。難しい技術は要らず、1案件ずつ短時間で完結する仕事が中心です。",
+    first_action: "クラウドワークスに登録して『初心者歓迎』『データ入力』で検索。まず1件受注することを目標にしましょう。",
+    site1: { name: "クラウドワークス", label: "初心者向け案件から探す", url: "https://crowdworks.jp/" },
+    site2: { name: "ランサーズ", label: "単発タスクも見たい人向け", url: "https://www.lancers.jp/" },
+    usage_tip: "💡 クラウドワークスは初心者向け案件が多め。ランサーズは単発タスク案件にも取り組みやすい。",
+    caution: "⚠ ここで紹介するのは在宅でできるオンライン案件です。現地に行く短時間バイトとは異なります。"
   },
-  {
-    text: "作業時間はどれくらい取れますか？",
-    options: ["30分以内", "1〜2時間", "それ以上"]
+  "Webライター": {
+    type: "Webライター",
+    summary: "文章を書いてお金をもらう仕事。最初は単価が低くても、実績を積むと着実に収入が上がっていく。",
+    reason: "在宅で取り組める・1〜2時間以上時間が取れる・新しいことを学べる、という条件に合っています。書き続けることでスキルは自然と身につきます。",
+    first_action: "クラウドワークスで『ライター 初心者歓迎』で検索し、文字単価0.3円〜の案件に応募してみましょう。まず1本納品することが最初のゴールです。",
+    site1: { name: "クラウドワークス", label: "案件数重視ならこちら", url: "https://crowdworks.jp/" },
+    site2: { name: "サグーワークス", label: "ライター特化で伸ばしたい人向け", url: "https://works.sagooo.com/" },
+    usage_tip: "💡 クラウドワークスは案件数が多く応募しやすい。サグーワークスはライター専門で、テスト合格で単価が上がる仕組みがある。",
+    caution: "⚠ 最初の数件は単価が低め。プロフィールと実績を丁寧に作ることで、3ヶ月後には収入が変わることも多いです。"
   },
-  {
-    text: "新しいことを覚えるのは苦手ですか？",
-    options: ["苦手", "普通", "得意"]
+  "動画編集": {
+    type: "動画編集",
+    summary: "YouTubeやSNS向けの動画を編集する仕事。需要が高く、スキルが身につけば単価も上がりやすい。",
+    reason: "在宅OK・まとまった作業時間が取れる・新しいことへの意欲がある、という条件に合っています。最初は無料ソフトで十分始められます。",
+    first_action: "まずCapCutやDaVinci Resolveを入れて、入門動画を1本見てみましょう。操作に慣れてからクラウドワークスで案件を探す流れがおすすめです。",
+    site1: { name: "クラウドワークス", label: "案件を探して始めるならこちら", url: "https://crowdworks.jp/" },
+    site2: { name: "ココナラ", label: "スキル出品で広げたい人向け", url: "https://coconala.com/" },
+    usage_tip: "💡 クラウドワークスは企業案件が多く安定しやすい。ココナラは実績が増えてから使うと強い。",
+    caution: "⚠ ソフトの使い方を覚える時間が最初に必要。焦らず1〜2ヶ月かけて基礎を固めるのが長続きのコツです。"
+  },
+  "AI副業": {
+    type: "AI副業",
+    summary: "AIツールを使った文章作成・リサーチ・SNS投稿文作りなど。パソコンが使えてAIに興味があれば今すぐ始められる。",
+    reason: "パソコンが使える・在宅OK・新しいことを学べる、という条件に合っています。ChatGPTなどを活用すれば、ライティングやリサーチ系の仕事を効率よく進められます。",
+    first_action: "まずChatGPTの無料版で、記事の見出し案や商品説明文を作る練習をしてみましょう。その後、クラウドワークスでAIライティング案件を探すのがおすすめです。",
+    site1: { name: "クラウドワークス", label: "AI案件を探すならこちら", url: "https://crowdworks.jp/" },
+    site2: { name: "ランサーズ", label: "SNS運用系も見たい人向け", url: "https://www.lancers.jp/" },
+    usage_tip: "💡 クラウドワークスで『ChatGPT』『AIライティング』で検索すると関連案件が見つかりやすい。ランサーズはSNS運用補助などもある。",
+    caution: "⚠ AIに丸投げするだけでなく、内容を確認・修正する力が必要です。『AIを使える人』ではなく『AIを使って仕上げられる人』が強いです。"
+  },
+  "転売": {
+    type: "転売・フリマ販売",
+    summary: "不用品を売るところから始めて、仕入れて利益を出すビジネスへ。自分のペースで動ける副業。",
+    reason: "すぐ収入が欲しい・在宅でもできる・まとまった時間が取れる、という条件に合っています。まず家にある不用品を売るだけでも、副業の感覚がつかめます。",
+    first_action: "まず自宅にある使っていないものをメルカリに1品出品してみましょう。1品売れると、次に何をすればいいかがかなり見えてきます。",
+    site1: { name: "メルカリ", label: "まず1品売るならこちら", url: "https://jp.mercari.com/" },
+    site2: { name: "ラクマ", label: "手数料を抑えたい人向け", url: "https://fril.jp/" },
+    usage_tip: "💡 メルカリは利用者が多く売れやすい。ラクマは販売手数料が低めなので、慣れてきたら使い分けると効率がいい。",
+    caution: "⚠ 仕入れ転売は在庫リスクがあります。最初は不用品販売から始めて、売れる感覚をつかんでから広げるのがおすすめです。"
   }
+};
+
+const QUESTIONS = [
+  { text: "パソコンは使えますか？", options: ["使える", "少しなら", "使えない"] },
+  { text: "在宅でやりたいですか？", options: ["在宅のみ", "外でもOK", "どちらでも"] },
+  { text: "今すぐ収入が必要ですか？", options: ["すぐ欲しい", "どちらでも", "将来型でもOK"] },
+  { text: "作業時間はどれくらい取れますか？", options: ["30分以内", "1〜2時間", "それ以上"] },
+  { text: "新しいことを覚えるのは苦手ですか？", options: ["苦手", "普通", "得意"] }
+];
+
+const SCORE_MAP = [
+  {
+    "使える":   { "AI副業": 3, "動画編集": 3, "Webライター": 2, "スキマバイト": 1, "転売": 1 },
+    "少しなら": { "Webライター": 2, "AI副業": 2, "スキマバイト": 2, "転売": 1, "アンケートモニター": 1 },
+    "使えない": { "ポイ活": 3, "アンケートモニター": 3, "転売": 2 }
+  },
+  {
+    "在宅のみ": { "AI副業": 3, "Webライター": 3, "動画編集": 3, "アンケートモニター": 2, "ポイ活": 2, "スキマバイト": 2, "転売": 2 },
+    "外でもOK": { "転売": 2, "スキマバイト": 1, "ポイ活": 1 },
+    "どちらでも": { "AI副業": 2, "Webライター": 2, "動画編集": 2, "転売": 2, "スキマバイト": 2, "アンケートモニター": 1, "ポイ活": 1 }
+  },
+  {
+    "すぐ欲しい": { "ポイ活": 3, "アンケートモニター": 3, "スキマバイト": 3, "転売": 2 },
+    "どちらでも": { "Webライター": 2, "転売": 2, "スキマバイト": 2, "AI副業": 1, "アンケートモニター": 1, "ポイ活": 1 },
+    "将来型でもOK": { "動画編集": 3, "AI副業": 3, "Webライター": 3 }
+  },
+  {
+    "30分以内": { "ポイ活": 3, "アンケートモニター": 3, "スキマバイト": 2 },
+    "1〜2時間": { "Webライター": 3, "AI副業": 2, "転売": 2, "スキマバイト": 2, "アンケートモニター": 1 },
+    "それ以上": { "動画編集": 3, "Webライター": 2, "AI副業": 2, "転売": 2 }
+  },
+  {
+    "苦手": { "ポイ活": 3, "アンケートモニター": 3, "スキマバイト": 2, "転売": 1 },
+    "普通": { "Webライター": 2, "転売": 2, "スキマバイト": 1, "アンケートモニター": 1 },
+    "得意": { "AI副業": 3, "動画編集": 3, "Webライター": 2 }
+  }
+];
+
+const TIE_BREAK_ORDER = [
+  "AI副業",
+  "動画編集",
+  "Webライター",
+  "転売",
+  "スキマバイト",
+  "アンケートモニター",
+  "ポイ活"
 ];
 
 let current = 0;
 let answers = [];
+let latestResult = null;
 
-function render() {
-  const q = questions[current];
+function renderQuestion() {
+  const q = QUESTIONS[current];
   document.getElementById('qNum').textContent = `Q${current + 1}`;
   document.getElementById('qText').textContent = q.text;
-
-  const fill = ((current) / questions.length) * 100;
-  document.getElementById('progressFill').style.width = fill + '%';
-  document.getElementById('progressLabel').textContent = `${current} / ${questions.length}`;
+  document.getElementById('progressFill').style.width = `${(current / QUESTIONS.length) * 100}%`;
+  document.getElementById('progressLabel').textContent = `${current + 1} / ${QUESTIONS.length}`;
 
   const container = document.getElementById('options');
   container.innerHTML = '';
-  q.options.forEach((opt, i) => {
+
+  q.options.forEach(opt => {
     const btn = document.createElement('button');
     btn.className = 'option';
+    btn.type = 'button';
     btn.textContent = opt;
-    btn.onclick = () => choose(opt);
+    btn.onclick = () => chooseAnswer(opt);
     container.appendChild(btn);
   });
 
-  // Re-trigger animation
   const card = document.getElementById('questionCard');
   card.style.animation = 'none';
   void card.offsetWidth;
   card.style.animation = '';
 }
 
-function choose(answer) {
+function chooseAnswer(answer) {
   answers.push(answer);
   current++;
 
-  if (current < questions.length) {
-    render();
+  if (current < QUESTIONS.length) {
+    renderQuestion();
   } else {
     showResult();
   }
 }
 
-function showResult() {
-  document.getElementById('progressFill').style.width = '100%';
-  document.getElementById('progressLabel').textContent = `5 / 5`;
+function calculateResult() {
+  const scores = {
+    "ポイ活": 0,
+    "アンケートモニター": 0,
+    "スキマバイト": 0,
+    "Webライター": 0,
+    "動画編集": 0,
+    "AI副業": 0,
+    "転売": 0
+  };
 
-  document.getElementById('questionCard').style.display = 'none';
-  const rc = document.getElementById('resultCard');
-  rc.classList.add('show');
+  answers.forEach((answer, questionIndex) => {
+    const rule = SCORE_MAP[questionIndex]?.[answer];
+    if (!rule) return;
 
-  document.getElementById('resultTitle').innerHTML = '診断中<em>…</em>';
-  document.getElementById('loadingDots').style.display = 'flex';
-  document.getElementById('resultBody').textContent = '';
-  document.getElementById('errorMsg').textContent = '';
+    Object.entries(rule).forEach(([job, point]) => {
+      scores[job] += point;
+    });
+  });
 
-  callClaude();
-}
-
-async function callClaude() {
-  const qa = questions.map((q, i) => `Q: ${q.text} → A: ${answers[i]}`).join('\n');
-
-  const prompt = `あなたは副業アドバイザーです。以下のユーザーの回答をもとに、最適な副業を診断してください。
-
-${qa}
-
-副業の候補: ポイ活、アンケートモニター、スキマバイト、Webライター、動画編集、AI副業、転売
-
-【出力形式】
-- 最初の1行: 「◎ おすすめ副業: ○○」（最も合う1〜2個）
-- 次に2〜3行: なぜその副業が合っているかの理由を、ユーザーの回答に触れながら自然な日本語で
-- 最後に1行: 背中を押す一言（明るく、押しつけがましくなく）
-
-文体は短く、テンポよく。絵文字は使わない。`;
-
-  try {
-    const res = await fetch("https://fukugyo-api.siki0524.workers.dev/", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({
-        model: "claude-sonnet-4-20250514",
-        max_tokens: 1000,
-        messages: [{ role: "user", content: prompt }]
-      })
+  const ranking = Object.entries(scores)
+    .sort((a, b) => {
+      if (b[1] !== a[1]) return b[1] - a[1];
+      return TIE_BREAK_ORDER.indexOf(a[0]) - TIE_BREAK_ORDER.indexOf(b[0]);
     });
 
-    const data = await res.json();
-    const text = data.content?.[0]?.text || '';
-
-    if (!text) throw new Error('empty');
-
-    // Parse first line as title
-    const lines = text.trim().split('\n').filter(l => l.trim());
-    const titleLine = lines[0];
-    const bodyLines = lines.slice(1).join('\n');
-
-    document.getElementById('loadingDots').style.display = 'none';
-    document.getElementById('resultTitle').innerHTML = titleLine.replace('◎', '').trim();
-    
-    const bodyEl = document.getElementById('resultBody');
-    bodyEl.textContent = '';
-
-    // Typewriter effect
-    let i = 0;
-    const chars = bodyLines;
-    const tick = setInterval(() => {
-      bodyEl.textContent += chars[i];
-      i++;
-      if (i >= chars.length) clearInterval(tick);
-    }, 18);
-
-  } catch (e) {
-    document.getElementById('loadingDots').style.display = 'none';
-    document.getElementById('resultTitle').textContent = '診断できませんでした';
-    document.getElementById('errorMsg').textContent = 'エラーが発生しました。もう一度お試しください。';
-  }
+  return {
+    winner: ranking[0][0],
+    ranking,
+    scores
+  };
 }
 
-function reset() {
+function renderSites(result) {
+  const sitesEl = document.getElementById('resultSites');
+  sitesEl.innerHTML = '';
+
+  [result.site1, result.site2].forEach(site => {
+    const a = document.createElement('a');
+    a.href = site.url;
+    a.target = '_blank';
+    a.rel = 'noopener noreferrer';
+    a.className = 'site-btn';
+    a.innerHTML = `
+      <div class="site-btn-left">
+        <span class="site-name">${site.name}</span>
+        <span class="site-label">${site.label}</span>
+      </div>
+      <span class="site-arrow">→</span>
+    `;
+    sitesEl.appendChild(a);
+  });
+}
+
+function renderSubResult(ranking) {
+  const subBox = document.getElementById('subResultBox');
+  const subText = document.getElementById('subResultText');
+
+  if (!ranking[1]) {
+    subBox.style.display = 'none';
+    return;
+  }
+
+  const [secondName, secondScore] = ranking[1];
+  const [firstName, firstScore] = ranking[0];
+
+  const closeBattle = firstScore - secondScore <= 1;
+  const message = closeBattle
+    ? `今回の回答では <strong>${secondName}</strong> もかなり近い候補でした。少しでも「こっちも気になる」と感じたら、次回は回答を変えて見比べてもOKです。`
+    : `次点は <strong>${secondName}</strong> でした。まずは今回の結果から動きつつ、余裕が出たらこちらも検討できます。`;
+
+  subText.innerHTML = message;
+  subBox.style.display = 'block';
+}
+
+function renderDebug(ranking, scores) {
+  const answerLines = QUESTIONS.map((q, i) => `Q${i + 1}. ${q.text}\n→ ${answers[i]}`).join('\n\n');
+  const scoreLines = ranking.map(([name, score], index) => `${index + 1}. ${name}: ${score}点`).join('\n');
+
+  document.getElementById('debugBox').textContent = `【回答内容】\n${answerLines}\n\n【スコア順位】\n${scoreLines}`;
+}
+
+function renderResult(resultObj) {
+  const result = RESULT_DATA[resultObj.winner];
+  latestResult = resultObj;
+
+  document.getElementById('resultType').textContent = result.type;
+  document.getElementById('resultSummary').textContent = result.summary;
+  document.getElementById('resultReason').textContent = result.reason;
+  document.getElementById('resultFirstAction').textContent = result.first_action;
+  document.getElementById('resultUsageTip').textContent = result.usage_tip;
+  document.getElementById('resultCaution').textContent = result.caution;
+
+  renderSites(result);
+  renderSubResult(resultObj.ranking);
+  renderDebug(resultObj.ranking, resultObj.scores);
+}
+
+function showResult() {
+  const resultObj = calculateResult();
+
+  document.getElementById('progressFill').style.width = '100%';
+  document.getElementById('progressLabel').textContent = `${QUESTIONS.length} / ${QUESTIONS.length}`;
+  document.getElementById('questionCard').style.display = 'none';
+  document.getElementById('resultCard').classList.add('show');
+  document.getElementById('debugBox').style.display = 'none';
+
+  renderResult(resultObj);
+}
+
+function resetDiagnosis() {
   current = 0;
   answers = [];
+  latestResult = null;
   document.getElementById('questionCard').style.display = 'block';
   document.getElementById('resultCard').classList.remove('show');
-  render();
+  document.getElementById('debugBox').style.display = 'none';
+  renderQuestion();
 }
 
-render();
+function toggleDebug() {
+  const box = document.getElementById('debugBox');
+  box.style.display = box.style.display === 'block' ? 'none' : 'block';
+}
+
+renderQuestion();
 </script>
 </body>
 </html>
